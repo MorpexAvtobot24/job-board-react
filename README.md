@@ -36,7 +36,7 @@ npm run preview
 
 Проєкт підготовлено для Vercel. Файл `vercel.json` перенаправляє SPA-маршрути на `index.html`.
 
-**Посилання на розгорнутий застосунок:** _додайте URL Vercel після публікації._
+**Посилання на розгорнутий застосунок:** https://job-board-react-olive.vercel.app/jobs
 
 ## Архітектура
 
